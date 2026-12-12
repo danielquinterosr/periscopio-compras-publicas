@@ -1,20 +1,20 @@
 {
-  "last_update_iso": "2026-12-11T22:19:36.203193Z",
+  "last_update_iso": "2026-12-12T21:03:52.288467Z",
   "repo": "danielquinterosr/periscopio-compras-publicas",
   "paths": {
     "compra_agil_xlsx": "data/compra_agil.xlsx",
     "registry": "opportunities_registry.json"
   },
   "counts": {
-    "total_current": 7648,
-    "shown": 1059,
-    "licitaciones_total": 264000,
-    "compra_agil_total": 6848,
+    "total_current": 6385,
+    "shown": 206,
+    "licitaciones_total": 5000,
+    "compra_agil_total": 5585,
     "reviewed_ids_from_issues": 0,
     "reviewed_licitaciones_shown": 0,
     "reviewed_compra_agil_shown": 0,
-    "shown_licitaciones": 800,
-    "shown_compra_agil": 259,
+    "shown_licitaciones": 0,
+    "shown_compra_agil": 206,
     "detalle_ok": 400,
     "detalle_fail": 0,
     "candidates_top": 800,
