@@ -427,58 +427,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "3789-432-COT26",
-    "title": "Adquisición de Equipos de Apoyo Diagnostico para UAPO",
-    "buyer": "I MUNICIPALIDAD DE PAILLACO",
-    "status": "Publicada",
-    "amount_clp": 6950000.0,
-    "published_at": "2026-12-09 16:23",
-    "close_at": "2026-12-12 23:36",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=3789-432-COT26",
-    "score": 11,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 3.333333333333333,
-        "amount_0_10": 10.0,
-        "total_0_10": 5.333333333333333,
-        "display_max": 20,
-        "display_score": 11
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 4.0,
-        "exclude_points": 0.0,
-        "raw_points": 4.0,
-        "max_points": 12.0,
-        "score_0_10": 3.333333333333333,
-        "include_hits": [
-          {
-            "pattern": "\\bencuest(a|as|ar|ado|ados)\\b|\\blevantamiento\\b|\\bdiagn[oó]stico(s)?\\b|\\bevaluaci[oó]n(es)?\\b",
-            "weight": 4.0,
-            "note": "Medición / diagnóstico / evaluación"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 6950000.0,
-        "band": "+6MM",
-        "band_points": 7.0,
-        "score_0_10": 10.0
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "800-8105-COT26",
     "title": "19.0138 CATETER DIAGNOSTICO MULTIELECTRODO AVANZADO HD GRID",
     "buyer": "UNIVERSIDAD DE CHILE",
@@ -1311,58 +1259,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "1561140-2-COT26",
-    "title": "MANTENCIÓN, CONFECCIÓN Y MONTAJE DE LONAS IMPERMEABLES PARA LA SALA DE CAPACITACIÓN Y ESPACIO NETWORKING DEL CENTRO DE NEGOCIOS SERCOTEC IQUIQUE",
-    "buyer": "CENTRO DE DESARROLLO DE NEGOCIOS SERCOTEC IQUIQUE",
-    "status": "Publicada",
-    "amount_clp": 7000000.0,
-    "published_at": "2026-12-07 17:48",
-    "close_at": "2026-12-13 06:11",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1561140-2-COT26",
-    "score": 10,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 10.0,
-        "total_0_10": 4.75,
-        "display_max": 20,
-        "display_score": 10
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 7000000.0,
-        "band": "+6MM",
-        "band_points": 7.0,
-        "score_0_10": 10.0
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "1300-274-COT26",
     "title": "SOLICITUD DE SERVICIO DE DIAGNÓSTICO TÉCNICO DE EQUIPOS DE CLIMATIZACIÓN, REFRIGERACIÓN Y EXTRACCIÓN DEL ELEAM DE ARICA",
     "buyer": "SERVICIO NACIONAL DEL ADULTO MAYOR",
@@ -1458,58 +1354,6 @@
       },
       "amount": {
         "amount_clp": 6544021.0,
-        "band": "+6MM",
-        "band_points": 7.0,
-        "score_0_10": 10.0
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "1057390-381-COT26",
-    "title": "Materiales educativos para el plan anual de capacitación y los talleres comunitarios del Programa Más Salud en Comunidad",
-    "buyer": "SERVICIO DE SALUD ARAUCANIA NORTE",
-    "status": "Publicada",
-    "amount_clp": 7280000.0,
-    "published_at": "2026-12-03 16:11",
-    "close_at": "2026-12-13 05:59",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1057390-381-COT26",
-    "score": 10,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 10.0,
-        "total_0_10": 4.75,
-        "display_max": 20,
-        "display_score": 10
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 7280000.0,
         "band": "+6MM",
         "band_points": 7.0,
         "score_0_10": 10.0
@@ -1779,14 +1623,14 @@
   },
   {
     "source": "compra_agil",
-    "id": "2324-1410-COT26",
-    "title": "ESTANQUES DE COMBUSTIBLE PARA CAMIONETA M-29 TALLER DE MANTENIMIENTO / DIR. DE OPERACIONES",
-    "buyer": "I MUNICIPALIDAD DE PUERTO MONTT",
+    "id": "3348-128-COT26",
+    "title": "DIPLOMADO EN MECANISMOS DE PAGO EN SALUD BASADOS EN GRUPOS RELACIONADOS CON EL DIAGNOSTICO (GRD) ORIENTADO A L GESTION CLINICA Y FINANCIERA  PARA PERSONAL DEL CCMA",
+    "buyer": "Ejercito de Chile",
     "status": "Publicada",
-    "amount_clp": 5283600.0,
-    "published_at": "2026-12-10 10:51",
-    "close_at": "2026-12-13 08:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=2324-1410-COT26",
+    "amount_clp": 4200000.0,
+    "published_at": "2026-12-09 12:37",
+    "close_at": "2026-12-15 15:00",
+    "url": "https://buscador.mercadopublico.cl/ficha?code=3348-128-COT26",
     "score": 9,
     "score_detail": {
       "rules_source": null,
@@ -1795,9 +1639,9 @@
         "amount": 0.3
       },
       "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 8.571428571428571,
-        "total_0_10": 4.321428571428571,
+        "keywords_0_10": 3.333333333333333,
+        "amount_0_10": 7.142857142857143,
+        "total_0_10": 4.476190476190476,
         "display_max": 20,
         "display_score": 9
       },
@@ -1806,25 +1650,25 @@
         "reason": null
       },
       "keywords": {
-        "include_points": 3.0,
+        "include_points": 4.0,
         "exclude_points": 0.0,
-        "raw_points": 3.0,
+        "raw_points": 4.0,
         "max_points": 12.0,
-        "score_0_10": 2.5,
+        "score_0_10": 3.333333333333333,
         "include_hits": [
           {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
+            "pattern": "\\bencuest(a|as|ar|ado|ados)\\b|\\blevantamiento\\b|\\bdiagn[oó]stico(s)?\\b|\\bevaluaci[oó]n(es)?\\b",
+            "weight": 4.0,
+            "note": "Medición / diagnóstico / evaluación"
           }
         ],
         "exclude_hits": []
       },
       "amount": {
-        "amount_clp": 5283600.0,
-        "band": "5–6MM",
-        "band_points": 6.0,
-        "score_0_10": 8.571428571428571
+        "amount_clp": 4200000.0,
+        "band": "4–5MM",
+        "band_points": 5.0,
+        "score_0_10": 7.142857142857143
       }
     },
     "reviewed": false
@@ -1877,58 +1721,6 @@
         "band": "4–5MM",
         "band_points": 5.0,
         "score_0_10": 7.142857142857143
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "1035685-434-COT26",
-    "title": "EQUIPOS TRIFASICOS",
-    "buyer": "CENTRO DE FORMACION TECNICA ESTATAL DE LA REGION DE LOS RIOS",
-    "status": "Publicada",
-    "amount_clp": 5800000.0,
-    "published_at": "2026-12-04 14:01",
-    "close_at": "2026-12-13 11:38",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1035685-434-COT26",
-    "score": 9,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 8.571428571428571,
-        "total_0_10": 4.321428571428571,
-        "display_max": 20,
-        "display_score": 9
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 5800000.0,
-        "band": "5–6MM",
-        "band_points": 6.0,
-        "score_0_10": 8.571428571428571
       }
     },
     "reviewed": false
@@ -2923,58 +2715,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "1422824-2155-COT26",
-    "title": "(ETL) Catéter diagnóstico Simmons 2 hidrofílico [222P463] SOLICITA ANGIOGRAFÍA",
-    "buyer": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR",
-    "status": "Publicada",
-    "amount_clp": 2100000.0,
-    "published_at": "2026-12-11 15:51",
-    "close_at": "2026-12-12 18:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1422824-2155-COT26",
-    "score": 7,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 3.333333333333333,
-        "amount_0_10": 4.285714285714286,
-        "total_0_10": 3.6190476190476186,
-        "display_max": 20,
-        "display_score": 7
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 4.0,
-        "exclude_points": 0.0,
-        "raw_points": 4.0,
-        "max_points": 12.0,
-        "score_0_10": 3.333333333333333,
-        "include_hits": [
-          {
-            "pattern": "\\bencuest(a|as|ar|ado|ados)\\b|\\blevantamiento\\b|\\bdiagn[oó]stico(s)?\\b|\\bevaluaci[oó]n(es)?\\b",
-            "weight": 4.0,
-            "note": "Medición / diagnóstico / evaluación"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 2100000.0,
-        "band": "2–3MM",
-        "band_points": 3.0,
-        "score_0_10": 4.285714285714286
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "4769-118-COT26",
     "title": "Mantención preventiva de cabina sanitaria y diagnóstico de fallas, ambulancia Hyundai patente SGCX-27",
     "buyer": "I MUNICIPALIDAD DE LA ESTRELLA",
@@ -3241,7 +2981,7 @@
     "status": "Publicada",
     "amount_clp": 2500000.0,
     "published_at": "2026-12-11 10:31",
-    "close_at": "2026-12-13 11:00",
+    "close_at": "2026-12-15 11:28",
     "url": "https://buscador.mercadopublico.cl/ficha?code=1447930-705-COT26",
     "score": 7,
     "score_detail": {
@@ -3969,7 +3709,7 @@
     "status": "Publicada",
     "amount_clp": 300885.0,
     "published_at": "2026-12-11 19:05",
-    "close_at": "2026-12-12 19:10",
+    "close_at": "2026-12-14 13:09",
     "url": "https://buscador.mercadopublico.cl/ficha?code=1485923-80-COT26",
     "score": 6,
     "score_detail": {
@@ -5159,58 +4899,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "5611-75-COT26",
-    "title": "SERVICIO DE DIAGNÓSTICO INTEGRAL MECÁNICO Y ELECTRÓNICO MEDIANTE ESCÁNER PARA MINIBÚS PEUGEOT TRAVELLER",
-    "buyer": "SERVICIO REGIONAL DE LA VIVIENDA Y URBAN",
-    "status": "Publicada",
-    "amount_clp": 120000.0,
-    "published_at": "2026-12-09 18:07",
-    "close_at": "2026-12-13 11:52",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=5611-75-COT26",
-    "score": 6,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 3.333333333333333,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.7619047619047614,
-        "display_max": 20,
-        "display_score": 6
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 4.0,
-        "exclude_points": 0.0,
-        "raw_points": 4.0,
-        "max_points": 12.0,
-        "score_0_10": 3.333333333333333,
-        "include_hits": [
-          {
-            "pattern": "\\bencuest(a|as|ar|ado|ados)\\b|\\blevantamiento\\b|\\bdiagn[oó]stico(s)?\\b|\\bevaluaci[oó]n(es)?\\b",
-            "weight": 4.0,
-            "note": "Medición / diagnóstico / evaluación"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 120000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "1177296-153-COT26",
     "title": "servicio de capacitación en modalidad webinar para colaboradores acreditados",
     "buyer": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA",
@@ -5254,58 +4942,6 @@
       },
       "amount": {
         "amount_clp": 2800000.0,
-        "band": "2–3MM",
-        "band_points": 3.0,
-        "score_0_10": 4.285714285714286
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "2628-759-COT26",
-    "title": "Implementos para Talleres Promoción de Salud 2026",
-    "buyer": "I MUNICIPALIDAD DE PUTAENDO",
-    "status": "Publicada",
-    "amount_clp": 2535000.0,
-    "published_at": "2026-12-09 16:13",
-    "close_at": "2026-12-13 04:41",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=2628-759-COT26",
-    "score": 6,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 4.285714285714286,
-        "total_0_10": 3.0357142857142856,
-        "display_max": 20,
-        "display_score": 6
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 2535000.0,
         "band": "2–3MM",
         "band_points": 3.0,
         "score_0_10": 4.285714285714286
@@ -5627,58 +5263,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "3921-516-COT26",
-    "title": "CAPACITACION EXCELL AVANZADO DSM VILLARRICA",
-    "buyer": "I MUNICIPALIDAD DE VILLARRICA",
-    "status": "Publicada",
-    "amount_clp": 2437419.0,
-    "published_at": "2026-12-04 15:40",
-    "close_at": "2026-12-13 01:26",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=3921-516-COT26",
-    "score": 6,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 4.285714285714286,
-        "total_0_10": 3.0357142857142856,
-        "display_max": 20,
-        "display_score": 6
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 2437419.0,
-        "band": "2–3MM",
-        "band_points": 3.0,
-        "score_0_10": 4.285714285714286
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "1485-101-COT26",
     "title": "Mantención preventiva 50.000 km y diagnóstico con escáner, camioneta JMC Vigus Work 4x4 año 2024",
     "buyer": "Departamento Provincial de Educación Bío Bío",
@@ -5829,58 +5413,6 @@
         "band": "1–2MM",
         "band_points": 2.0,
         "score_0_10": 2.8571428571428568
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "1305543-131-COT26",
-    "title": "INSTRUMENTOS DE EVALUACION PSICOPEDAGOGICA",
-    "buyer": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE MARGA MARGA",
-    "status": "Publicada",
-    "amount_clp": 400000.0,
-    "published_at": "2026-12-01 09:59",
-    "close_at": "2026-12-13 14:48",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1305543-131-COT26",
-    "score": 6,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 3.333333333333333,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.7619047619047614,
-        "display_max": 20,
-        "display_score": 6
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 4.0,
-        "exclude_points": 0.0,
-        "raw_points": 4.0,
-        "max_points": 12.0,
-        "score_0_10": 3.333333333333333,
-        "include_hits": [
-          {
-            "pattern": "\\bencuest(a|as|ar|ado|ados)\\b|\\blevantamiento\\b|\\bdiagn[oó]stico(s)?\\b|\\bevaluaci[oó]n(es)?\\b",
-            "weight": 4.0,
-            "note": "Medición / diagnóstico / evaluación"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 400000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
       }
     },
     "reviewed": false
@@ -6242,6 +5774,58 @@
       },
       "amount": {
         "amount_clp": 1500000.0,
+        "band": "1–2MM",
+        "band_points": 2.0,
+        "score_0_10": 2.8571428571428568
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "source": "compra_agil",
+    "id": "3594-1239-COT26",
+    "title": "PRESENTACIÓN ARTÍSTICA Y SERVICIO DE ANIMACIÓN PARA CEREMONIA DE CIERRE Y CERTIFICACIÓN DE TALLERES DE ORGANIZACIONES COMUNITARIAS",
+    "buyer": "I MUNICIPALIDAD DE PORTEZUELO",
+    "status": "Publicada",
+    "amount_clp": 1000000.0,
+    "published_at": "2026-12-11 12:39",
+    "close_at": "2026-12-13 21:10",
+    "url": "https://buscador.mercadopublico.cl/ficha?code=3594-1239-COT26",
+    "score": 5,
+    "score_detail": {
+      "rules_source": null,
+      "weights": {
+        "keywords": 0.7,
+        "amount": 0.3
+      },
+      "score": {
+        "keywords_0_10": 2.5,
+        "amount_0_10": 2.8571428571428568,
+        "total_0_10": 2.6071428571428568,
+        "display_max": 20,
+        "display_score": 5
+      },
+      "gate": {
+        "enabled": true,
+        "reason": null
+      },
+      "keywords": {
+        "include_points": 3.0,
+        "exclude_points": 0.0,
+        "raw_points": 3.0,
+        "max_points": 12.0,
+        "score_0_10": 2.5,
+        "include_hits": [
+          {
+            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
+            "weight": 3.0,
+            "note": "Capacitación / talleres"
+          }
+        ],
+        "exclude_hits": []
+      },
+      "amount": {
+        "amount_clp": 1000000.0,
         "band": "1–2MM",
         "band_points": 2.0,
         "score_0_10": 2.8571428571428568
@@ -6719,58 +6303,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "2656-1510-COT26",
-    "title": "SERVICIO DE PRODUCCIÓN Y DESARROLLO DE EVENTO- TALLERES LABORALES",
-    "buyer": "I MUNICIPALIDAD DE TOME",
-    "status": "Publicada",
-    "amount_clp": 1451900.0,
-    "published_at": "2026-12-10 13:56",
-    "close_at": "2026-12-12 18:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=2656-1510-COT26",
-    "score": 5,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 2.8571428571428568,
-        "total_0_10": 2.6071428571428568,
-        "display_max": 20,
-        "display_score": 5
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 1451900.0,
-        "band": "1–2MM",
-        "band_points": 2.0,
-        "score_0_10": 2.8571428571428568
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "4709-29-COT26",
     "title": "Compra de artículos de oficina para la oficina de la Dirección Regional Valparaíso.",
     "buyer": "SERVICIO NACIONAL DE CAPACITACION Y EMPLEO",
@@ -6979,58 +6511,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "5586-3525-COT26",
-    "title": "J/T Insumos para el taller “Construcción Patrimonial”, Escuela de Artes y Oficios FRO2393",
-    "buyer": "UNIVERSIDAD DE LA FRONTERA",
-    "status": "Publicada",
-    "amount_clp": 1200000.0,
-    "published_at": "2026-12-09 16:33",
-    "close_at": "2026-12-13 13:26",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=5586-3525-COT26",
-    "score": 5,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 2.8571428571428568,
-        "total_0_10": 2.6071428571428568,
-        "display_max": 20,
-        "display_score": 5
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 1200000.0,
-        "band": "1–2MM",
-        "band_points": 2.0,
-        "score_0_10": 2.8571428571428568
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "4247-790-COT26",
     "title": "COMPRA DE APILADOR MANUAL Y TRASPALETA MANUAL PARA LA OFICINA DE EMERGENCIA",
     "buyer": "I MUNICIPALIDAD DE PUNITAQUI",
@@ -7074,58 +6554,6 @@
       },
       "amount": {
         "amount_clp": 2808400.0,
-        "band": "2–3MM",
-        "band_points": 3.0,
-        "score_0_10": 4.285714285714286
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "1428369-28-COT26",
-    "title": "MEMO 655/GUIAS BOLSILLO/ DIREDUC",
-    "buyer": "Corporación Municipal de Desarrollo Social Lampa",
-    "status": "Publicada",
-    "amount_clp": 2541000.0,
-    "published_at": "2026-12-09 13:28",
-    "close_at": "2026-12-13 05:13",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1428369-28-COT26",
-    "score": 5,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 1.6666666666666665,
-        "amount_0_10": 4.285714285714286,
-        "total_0_10": 2.452380952380952,
-        "display_max": 20,
-        "display_score": 5
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 2.0,
-        "exclude_points": 0.0,
-        "raw_points": 2.0,
-        "max_points": 12.0,
-        "score_0_10": 1.6666666666666665,
-        "include_hits": [
-          {
-            "pattern": "\\bsistematizaci[oó]n\\b|\\bmanual(es)?\\b|\\bgu[ií]a(s)?\\b|\\bprotocolo(s)?\\b",
-            "weight": 2.0,
-            "note": "Manuales / guías / protocolos"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 2541000.0,
         "band": "2–3MM",
         "band_points": 3.0,
         "score_0_10": 4.285714285714286
@@ -7707,58 +7135,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "5601-47-COT26",
-    "title": "Capacitación para conductores Posta Paposo Prog. Capacitacion universal",
-    "buyer": "I MUNICIPALIDAD DE TALTAL",
-    "status": "Publicada",
-    "amount_clp": 940000.0,
-    "published_at": "2026-12-11 16:33",
-    "close_at": "2026-12-13 08:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=5601-47-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 940000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "1380-5760-COT26",
     "title": "CURSO DE GOBERNANZA,  PROTECCIÓN DE DATOS Y  CIBERSEGURIDAD EN SALUD",
     "buyer": "HOSPITAL DOCTOR HERNAN HENRIQUEZ ARAVENA",
@@ -8270,58 +7646,6 @@
       },
       "amount": {
         "amount_clp": 177775.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "3904-1167-COT26",
-    "title": "OP26-1796 MONITOR/A TALLER TELAS CON MEMORIA ARTESANIA CON TELAS RECILADAS",
-    "buyer": "I MUNICIPALIDAD DE BULNES",
-    "status": "Publicada",
-    "amount_clp": 600000.0,
-    "published_at": "2026-12-11 13:00",
-    "close_at": "2026-12-13 13:59",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=3904-1167-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 600000.0,
         "band": "0–1MM",
         "band_points": 1.0,
         "score_0_10": 1.4285714285714284
@@ -9059,58 +8383,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "886182-301-COT26",
-    "title": "Adquisición sets de goniómetros plásticos para uso clínico y formación académica_C.S.",
-    "buyer": "UNIVERSIDAD DE AYSEN",
-    "status": "Publicada",
-    "amount_clp": 375000.0,
-    "published_at": "2026-12-10 17:45",
-    "close_at": "2026-12-12 18:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=886182-301-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 375000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "898-1365-COT26",
     "title": "TALLER DE MOVILIDAD EN EL AGUA",
     "buyer": "HOSPITAL CLAUDIO VICUNA",
@@ -9163,58 +8435,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "4066-605-COT26",
-    "title": "Servicio de Capacitación \" Dia de Campo: Uso y Manejo del Cerco Electrico con energía Renovable\"",
-    "buyer": "I MUNICIPALIDAD RIO IBANEZ",
-    "status": "Publicada",
-    "amount_clp": 750000.0,
-    "published_at": "2026-12-10 17:35",
-    "close_at": "2026-12-12 18:24",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=4066-605-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 750000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "3810-386-COT26",
     "title": "SOLICITA LA COMPRA DE JORNADA DE CAPACITACIÓN Y AUTOCUIDADO PARA AMBAS PROFESIONALES QUE INTEGRAN EL EQUIPO DEL PROGRAMA MUJERES JEFAS DE HOGAR, SOLICITUD N° 1611/26 PRO. MUJERES JEFAS DE HOGAR.",
     "buyer": "ILUSTRE MUNICIPALIDAD DE PICHILEMU",
@@ -9258,58 +8478,6 @@
       },
       "amount": {
         "amount_clp": 184698.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "1057432-592-COT26",
-    "title": "ADQUISICIÓN DE MATERIALES PARA JORNADA DE CAPACITACIÓN - DEPTO. SALUD MENTAL - SSC",
-    "buyer": "SERVICIO DE SALUD CONCEPCION",
-    "status": "Publicada",
-    "amount_clp": 520000.0,
-    "published_at": "2026-12-10 16:06",
-    "close_at": "2026-12-12 17:53",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1057432-592-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 520000.0,
         "band": "0–1MM",
         "band_points": 1.0,
         "score_0_10": 1.4285714285714284
@@ -9475,58 +8643,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "3443-423-COT26",
-    "title": "SERVICIO DE CAPACITACIÓN EN TERRENO SOBRE PRODUCCIÓN DE FERTILIZANTES ORGÁNICOS Y CONTROL ORGÁNICO DE PLAGAS Y ENFERMEDADES PARA USUARIOS PRODESAL",
-    "buyer": "I MUNICIPALIDAD DE PURRANQUE",
-    "status": "Publicada",
-    "amount_clp": 357702.0,
-    "published_at": "2026-12-10 13:44",
-    "close_at": "2026-12-12 18:30",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=3443-423-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 357702.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "3181-517-COT26",
     "title": "ALIMENTOS PARA IMPLEMENTACIÓN TALLER DE COCINA DE NIÑOS Y NIÑAS DEL PROGRAMA 4 A 7 - DIDECO.",
     "buyer": "ILUSTRE MUNICIPALIDAD DE MACHALI",
@@ -9622,58 +8738,6 @@
       },
       "amount": {
         "amount_clp": 900000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "4125-143-COT26",
-    "title": "LAMINAS PARA TALLERES",
-    "buyer": "ILUSTRE MUNICIPALIDAD MELIPEUCO",
-    "status": "Publicada",
-    "amount_clp": 48276.0,
-    "published_at": "2026-12-10 11:20",
-    "close_at": "2026-12-12 18:39",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=4125-143-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 48276.0,
         "band": "0–1MM",
         "band_points": 1.0,
         "score_0_10": 1.4285714285714284
@@ -9839,58 +8903,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "4856-391-COT26",
-    "title": "S/A N°1247 Adquisición Canasta de Insumos jornada de capacitación dpto de salud",
-    "buyer": "I MUNICIPALIDAD DE TIRUA",
-    "status": "Publicada",
-    "amount_clp": 330000.0,
-    "published_at": "2026-12-09 17:28",
-    "close_at": "2026-12-12 22:31",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=4856-391-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 330000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "2284-1002-COT26",
     "title": "ARTICULOS DE ESCRITORIO PARA TALLERES — SOLICITUD Nº 7025",
     "buyer": "I MUNICIPALIDAD VALDIVIA",
@@ -9995,58 +9007,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "4548-780-COT26",
-    "title": "TALLER MECANICO-COMPRA DE REPUESTOS PARA CAMION TOLVA PPU DXZZ-15",
-    "buyer": "I MUNICIPALIDAD DE QUINTERO",
-    "status": "Publicada",
-    "amount_clp": 266084.0,
-    "published_at": "2026-12-04 15:48",
-    "close_at": "2026-12-13 04:15",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=4548-780-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 266084.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "608-7487-COT26",
     "title": "(TTV) INSUMO EQUIVALENTE A GUIA DE NITINOL CON PUNTA RECTA HIDROFILICA, 0,25\" X 4,5MT (CPRE)",
     "buyer": "HOSPITAL DR GUSTAVO FRICKE DE VINA DEL MAR",
@@ -10093,58 +9053,6 @@
         "band": "1–2MM",
         "band_points": 2.0,
         "score_0_10": 2.8571428571428568
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "1375761-399-COT26",
-    "title": "Insumos de vestuaio y otros para taller laboral esc básica Juan Madrid Azola SLEP VALLE DIGUILLIN",
-    "buyer": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA VALLE DIGUILLÍN",
-    "status": "Publicada",
-    "amount_clp": 300000.0,
-    "published_at": "2026-12-04 13:01",
-    "close_at": "2026-12-13 12:50",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1375761-399-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 300000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
       }
     },
     "reviewed": false
@@ -10307,66 +9215,14 @@
   },
   {
     "source": "compra_agil",
-    "id": "4433-171-COT26",
-    "title": "ARTICULOS CAPACITACION PROGRAMA MAS AMA",
-    "buyer": "I MUNICIPALIDAD PAIHUANO",
+    "id": "1057491-2252-COT26",
+    "title": "GUIA HIDROFILICA UNIQUAL DE ASAHI INTECC (Guía Diagnóstica para uso Coronario y Periférico)",
+    "buyer": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA",
     "status": "Publicada",
-    "amount_clp": 45000.0,
-    "published_at": "2026-11-20 11:19",
-    "close_at": "2026-12-12 18:56",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=4433-171-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 45000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "875646-3078-COT26",
-    "title": "MASCARILLA P/NEBULIZAC.C/GUIA Y NEDOSIF Y VENTEAD",
-    "buyer": "Hospital Dr. Eduardo Pereira Ramirez",
-    "status": "Publicada",
-    "amount_clp": 100000.0,
-    "published_at": "2026-12-12 10:32",
-    "close_at": "2026-12-13 11:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=875646-3078-COT26",
+    "amount_clp": 500000.0,
+    "published_at": "2026-12-12 20:00",
+    "close_at": "2026-12-13 20:05",
+    "url": "https://buscador.mercadopublico.cl/ficha?code=1057491-2252-COT26",
     "score": 3,
     "score_detail": {
       "rules_source": null,
@@ -10401,7 +9257,7 @@
         "exclude_hits": []
       },
       "amount": {
-        "amount_clp": 100000.0,
+        "amount_clp": 500000.0,
         "band": "0–1MM",
         "band_points": 1.0,
         "score_0_10": 1.4285714285714284
