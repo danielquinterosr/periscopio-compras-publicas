@@ -59,7 +59,7 @@
     "status": "Publicada",
     "amount_clp": 7000000.0,
     "published_at": "2026-12-24 17:36",
-    "close_at": "2026-12-26 15:00",
+    "close_at": "2026-12-28 12:23",
     "url": "https://buscador.mercadopublico.cl/ficha?code=1026727-454-COT26",
     "score": 10,
     "score_detail": {
@@ -148,58 +148,6 @@
       },
       "amount": {
         "amount_clp": 7000000.0,
-        "band": "+6MM",
-        "band_points": 7.0,
-        "score_0_10": 10.0
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "1500781-144-COT26",
-    "title": "Carpeta enrollable de espuma para talleres de Deporte",
-    "buyer": "CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU",
-    "status": "Publicada",
-    "amount_clp": 7068600.0,
-    "published_at": "2026-12-23 09:49",
-    "close_at": "2026-12-26 12:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1500781-144-COT26",
-    "score": 10,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 10.0,
-        "total_0_10": 4.75,
-        "display_max": 20,
-        "display_score": 10
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 7068600.0,
         "band": "+6MM",
         "band_points": 7.0,
         "score_0_10": 10.0
@@ -1041,14 +989,14 @@
   },
   {
     "source": "compra_agil",
-    "id": "1044007-25-COT26",
-    "title": "SERVICIO DE DIAGNÓSTICO ELECTRÓNICO Y REPARACIÓN DE FALLA EN SISTEMA ADBLUE DE VEHÍCULO INSTITUCIONAL – SERNAPESCA ÑUBLE.",
-    "buyer": "Servicio Nacional de Pesca y Acuicultura",
+    "id": "2013-2368-COT26",
+    "title": "Adquisición de Baterías de Evaluación Psicomotora (EEDP y TEPSI) para Laboratorio de Enfermería",
+    "buyer": "UNIVERSIDAD ARTURO PRAT",
     "status": "Publicada",
-    "amount_clp": 300000.0,
-    "published_at": "2026-12-24 12:56",
-    "close_at": "2026-12-26 13:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1044007-25-COT26",
+    "amount_clp": 637170.0,
+    "published_at": "2026-12-26 12:37",
+    "close_at": "2026-12-27 12:40",
+    "url": "https://buscador.mercadopublico.cl/ficha?code=2013-2368-COT26",
     "score": 6,
     "score_detail": {
       "rules_source": null,
@@ -1083,7 +1031,59 @@
         "exclude_hits": []
       },
       "amount": {
-        "amount_clp": 300000.0,
+        "amount_clp": 637170.0,
+        "band": "0–1MM",
+        "band_points": 1.0,
+        "score_0_10": 1.4285714285714284
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "source": "compra_agil",
+    "id": "5178-6236-COT26",
+    "title": "501499/B5/SP 1085322/IZ (SERVICIO DE EVALUACION Y REPARACION FREEZER VERTICAL C/VISITA A TERRENO OLBLIGATORIA) C/VISITA A TERRENO OLBLIGATORIA)",
+    "buyer": "UNIVERSIDAD DE CHILE",
+    "status": "Publicada",
+    "amount_clp": 600000.0,
+    "published_at": "2026-12-26 09:07",
+    "close_at": "2026-12-29 20:00",
+    "url": "https://buscador.mercadopublico.cl/ficha?code=5178-6236-COT26",
+    "score": 6,
+    "score_detail": {
+      "rules_source": null,
+      "weights": {
+        "keywords": 0.7,
+        "amount": 0.3
+      },
+      "score": {
+        "keywords_0_10": 3.333333333333333,
+        "amount_0_10": 1.4285714285714284,
+        "total_0_10": 2.7619047619047614,
+        "display_max": 20,
+        "display_score": 6
+      },
+      "gate": {
+        "enabled": true,
+        "reason": null
+      },
+      "keywords": {
+        "include_points": 4.0,
+        "exclude_points": 0.0,
+        "raw_points": 4.0,
+        "max_points": 12.0,
+        "score_0_10": 3.333333333333333,
+        "include_hits": [
+          {
+            "pattern": "\\bencuest(a|as|ar|ado|ados)\\b|\\blevantamiento\\b|\\bdiagn[oó]stico(s)?\\b|\\bevaluaci[oó]n(es)?\\b",
+            "weight": 4.0,
+            "note": "Medición / diagnóstico / evaluación"
+          }
+        ],
+        "exclude_hits": []
+      },
+      "amount": {
+        "amount_clp": 600000.0,
         "band": "0–1MM",
         "band_points": 1.0,
         "score_0_10": 1.4285714285714284
@@ -1249,110 +1249,6 @@
   },
   {
     "source": "compra_agil",
-    "id": "1208094-102-COT26",
-    "title": "Contratación de arriendo de vehículo para el traslado de personas de la Unidad de Evaluación Formativa para la Adopción y Acogimiento y Dirección Regional.",
-    "buyer": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA NIÑEZ Y ADOLESCENCI",
-    "status": "Publicada",
-    "amount_clp": 350000.0,
-    "published_at": "2026-12-23 16:55",
-    "close_at": "2026-12-27 03:22",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1208094-102-COT26",
-    "score": 6,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 3.333333333333333,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.7619047619047614,
-        "display_max": 20,
-        "display_score": 6
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 4.0,
-        "exclude_points": 0.0,
-        "raw_points": 4.0,
-        "max_points": 12.0,
-        "score_0_10": 3.333333333333333,
-        "include_hits": [
-          {
-            "pattern": "\\bencuest(a|as|ar|ado|ados)\\b|\\blevantamiento\\b|\\bdiagn[oó]stico(s)?\\b|\\bevaluaci[oó]n(es)?\\b",
-            "weight": 4.0,
-            "note": "Medición / diagnóstico / evaluación"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 350000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "1500781-147-COT26",
-    "title": "Adquisición de contenedores para talleres de artes visuales",
-    "buyer": "CORPORACION MUNICIPAL DE DEPORTES, CULTURA, RECREACION Y FOMENTO DE HU",
-    "status": "Publicada",
-    "amount_clp": 2241960.0,
-    "published_at": "2026-12-23 13:51",
-    "close_at": "2026-12-26 10:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1500781-147-COT26",
-    "score": 6,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 4.285714285714286,
-        "total_0_10": 3.0357142857142856,
-        "display_max": 20,
-        "display_score": 6
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 2241960.0,
-        "band": "2–3MM",
-        "band_points": 3.0,
-        "score_0_10": 4.285714285714286
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "1151575-50-COT26",
     "title": "VELAS DE SOMBRA con INSTALACION",
     "buyer": "CENTRO DE FORMACION TECNICA DE LA REGION DE ATACAMA",
@@ -1451,58 +1347,6 @@
         "band": "1–2MM",
         "band_points": 2.0,
         "score_0_10": 2.8571428571428568
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "885-1054-COT26",
-    "title": "Servicio de diagnóstico técnico especializado del vehículo Hyundai H-1, placa patente BGVC26, perteneciente a la sede central de Santiago de la Contraloría General de la República, según terminos de r",
-    "buyer": "CONTRALORIA GENERAL DE LA REPUBLICA",
-    "status": "Publicada",
-    "amount_clp": 600000.0,
-    "published_at": "2026-12-18 17:16",
-    "close_at": "2026-12-27 03:38",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=885-1054-COT26",
-    "score": 6,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 3.333333333333333,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.7619047619047614,
-        "display_max": 20,
-        "display_score": 6
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 4.0,
-        "exclude_points": 0.0,
-        "raw_points": 4.0,
-        "max_points": 12.0,
-        "score_0_10": 3.333333333333333,
-        "include_hits": [
-          {
-            "pattern": "\\bencuest(a|as|ar|ado|ados)\\b|\\blevantamiento\\b|\\bdiagn[oó]stico(s)?\\b|\\bevaluaci[oó]n(es)?\\b",
-            "weight": 4.0,
-            "note": "Medición / diagnóstico / evaluación"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 600000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
       }
     },
     "reviewed": false
@@ -1873,15 +1717,15 @@
   },
   {
     "source": "compra_agil",
-    "id": "1250669-37-COT26",
-    "title": "TALLER DE CIENCIAS PROGRAMA 4 A 7",
-    "buyer": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE VALPARAÍSO",
+    "id": "1213002-499-COT26",
+    "title": "ADQUISICIÓN DE INSUMOS PARA TALLER BADMINTON",
+    "buyer": "CORP MUNICIPAL DE EDUCACION Y SAL",
     "status": "Publicada",
-    "amount_clp": 1600000.0,
-    "published_at": "2026-12-16 19:12",
-    "close_at": "2026-12-26 12:06",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=1250669-37-COT26",
-    "score": 5,
+    "amount_clp": 238000.0,
+    "published_at": "2026-12-26 09:23",
+    "close_at": "2026-12-28 09:00",
+    "url": "https://buscador.mercadopublico.cl/ficha?code=1213002-499-COT26",
+    "score": 4,
     "score_detail": {
       "rules_source": null,
       "weights": {
@@ -1890,10 +1734,10 @@
       },
       "score": {
         "keywords_0_10": 2.5,
-        "amount_0_10": 2.8571428571428568,
-        "total_0_10": 2.6071428571428568,
+        "amount_0_10": 1.4285714285714284,
+        "total_0_10": 2.1785714285714284,
         "display_max": 20,
-        "display_score": 5
+        "display_score": 4
       },
       "gate": {
         "enabled": true,
@@ -1915,10 +1759,10 @@
         "exclude_hits": []
       },
       "amount": {
-        "amount_clp": 1600000.0,
-        "band": "1–2MM",
-        "band_points": 2.0,
-        "score_0_10": 2.8571428571428568
+        "amount_clp": 238000.0,
+        "band": "0–1MM",
+        "band_points": 1.0,
+        "score_0_10": 1.4285714285714284
       }
     },
     "reviewed": false
@@ -1977,117 +1821,13 @@
   },
   {
     "source": "compra_agil",
-    "id": "4027-444-COT26",
-    "title": "Contratación de asesoría jurídica especializada para la presentación de recurso de reclamación ambiental del proyecto Parque Fotovoltaico Manquel Solar, comuna de Antuco.",
-    "buyer": "I MUNICIPALIDAD DE ANTUCO",
-    "status": "Publicada",
-    "amount_clp": 1550000.0,
-    "published_at": "2026-12-24 13:06",
-    "close_at": "2026-12-26 14:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=4027-444-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 1.6666666666666665,
-        "amount_0_10": 2.8571428571428568,
-        "total_0_10": 2.0238095238095237,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 2.0,
-        "exclude_points": 0.0,
-        "raw_points": 2.0,
-        "max_points": 12.0,
-        "score_0_10": 1.6666666666666665,
-        "include_hits": [
-          {
-            "pattern": "\\basesor[ií]a(s)?\\b|\\bconsultor[ií]a(s)?\\b",
-            "weight": 2.0,
-            "note": "Asesorías / consultorías"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 1550000.0,
-        "band": "1–2MM",
-        "band_points": 2.0,
-        "score_0_10": 2.8571428571428568
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "2196-427-COT26",
-    "title": "Adquisición productos alimentos Departamento Capacitación",
-    "buyer": "Hospital Psiquiátrico El Peral",
-    "status": "Publicada",
-    "amount_clp": 165354.0,
-    "published_at": "2026-12-24 12:14",
-    "close_at": "2026-12-26 11:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=2196-427-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 165354.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
     "id": "1213002-493-COT26",
     "title": "CAPACITACION Y AUTOCUIDADO",
     "buyer": "CORP MUNICIPAL DE EDUCACION Y SAL",
     "status": "Publicada",
     "amount_clp": 950000.0,
     "published_at": "2026-12-24 12:12",
-    "close_at": "2026-12-26 10:00",
+    "close_at": "2026-12-28 09:31",
     "url": "https://buscador.mercadopublico.cl/ficha?code=1213002-493-COT26",
     "score": 4,
     "score_detail": {
@@ -2228,58 +1968,6 @@
       },
       "amount": {
         "amount_clp": 237979.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "4230-115-COT26",
-    "title": "ADQUISICIÓN DE LIBROS DE CLASES, LIBROS DE ACTAS Y LIBROS DE PERSONAL C.P.R., DE USO PARA LAS CLASES DE LOS CARABINEROS ALUMNOS Y ALUMNAS DE LA ESCUELA DE FORMACIÓN DE CARABINEROS “SEDE VALDIVIA”",
-    "buyer": "Carabineros de Chile - Prefectura Valdivia",
-    "status": "Publicada",
-    "amount_clp": 700000.0,
-    "published_at": "2026-12-24 11:01",
-    "close_at": "2026-12-26 10:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=4230-115-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 700000.0,
         "band": "0–1MM",
         "band_points": 1.0,
         "score_0_10": 1.4285714285714284
@@ -2436,58 +2124,6 @@
       },
       "amount": {
         "amount_clp": 163000.0,
-        "band": "0–1MM",
-        "band_points": 1.0,
-        "score_0_10": 1.4285714285714284
-      }
-    },
-    "reviewed": false
-  },
-  {
-    "source": "compra_agil",
-    "id": "949-295-COT26",
-    "title": "Secreaduc Atacama Solicita la Adquisicion de Materiales de Saldo para Planes de Formacion Ciudadana Sol 03 194",
-    "buyer": "Mineduc Administración III Región",
-    "status": "Publicada",
-    "amount_clp": 229149.0,
-    "published_at": "2026-12-23 12:50",
-    "close_at": "2026-12-26 13:00",
-    "url": "https://buscador.mercadopublico.cl/ficha?code=949-295-COT26",
-    "score": 4,
-    "score_detail": {
-      "rules_source": null,
-      "weights": {
-        "keywords": 0.7,
-        "amount": 0.3
-      },
-      "score": {
-        "keywords_0_10": 2.5,
-        "amount_0_10": 1.4285714285714284,
-        "total_0_10": 2.1785714285714284,
-        "display_max": 20,
-        "display_score": 4
-      },
-      "gate": {
-        "enabled": true,
-        "reason": null
-      },
-      "keywords": {
-        "include_points": 3.0,
-        "exclude_points": 0.0,
-        "raw_points": 3.0,
-        "max_points": 12.0,
-        "score_0_10": 2.5,
-        "include_hits": [
-          {
-            "pattern": "\\bcapacitaci[oó]n\\b|\\bcurso(s)?\\b|\\bformaci[oó]n\\b|\\btaller(es)?\\b",
-            "weight": 3.0,
-            "note": "Capacitación / talleres"
-          }
-        ],
-        "exclude_hits": []
-      },
-      "amount": {
-        "amount_clp": 229149.0,
         "band": "0–1MM",
         "band_points": 1.0,
         "score_0_10": 1.4285714285714284
@@ -2852,6 +2488,58 @@
       },
       "amount": {
         "amount_clp": 249900.0,
+        "band": "0–1MM",
+        "band_points": 1.0,
+        "score_0_10": 1.4285714285714284
+      }
+    },
+    "reviewed": false
+  },
+  {
+    "source": "compra_agil",
+    "id": "780724-91-COT26",
+    "title": "Adquisición e instalación de un sistema de alarma de emergencia con activación manual y por control remoto para 3TA.",
+    "buyer": "ILUSTRE TERCER TRIBUNAL AMBIENTAL",
+    "status": "Publicada",
+    "amount_clp": 200000.0,
+    "published_at": "2026-12-26 22:41",
+    "close_at": "2026-12-28 11:30",
+    "url": "https://buscador.mercadopublico.cl/ficha?code=780724-91-COT26",
+    "score": 3,
+    "score_detail": {
+      "rules_source": null,
+      "weights": {
+        "keywords": 0.7,
+        "amount": 0.3
+      },
+      "score": {
+        "keywords_0_10": 1.6666666666666665,
+        "amount_0_10": 1.4285714285714284,
+        "total_0_10": 1.595238095238095,
+        "display_max": 20,
+        "display_score": 3
+      },
+      "gate": {
+        "enabled": true,
+        "reason": null
+      },
+      "keywords": {
+        "include_points": 2.0,
+        "exclude_points": 0.0,
+        "raw_points": 2.0,
+        "max_points": 12.0,
+        "score_0_10": 1.6666666666666665,
+        "include_hits": [
+          {
+            "pattern": "\\bsistematizaci[oó]n\\b|\\bmanual(es)?\\b|\\bgu[ií]a(s)?\\b|\\bprotocolo(s)?\\b",
+            "weight": 2.0,
+            "note": "Manuales / guías / protocolos"
+          }
+        ],
+        "exclude_hits": []
+      },
+      "amount": {
+        "amount_clp": 200000.0,
         "band": "0–1MM",
         "band_points": 1.0,
         "score_0_10": 1.4285714285714284
